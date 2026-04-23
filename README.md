@@ -70,7 +70,7 @@ mvn -Psource-run -pl site.ycsb:dataagent-binding -am -DskipTests package
 cd ..\..
 ```
 
-## Quick Smoke Test
+## Quick Test
 
 ```powershell
 cmd /c "external\YCSB\bin\ycsb.bat load dataagent -P external\YCSB\workloads\treeagent_probe.properties -p threadcount=1 -p operationcount=20"
