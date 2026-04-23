@@ -1,0 +1,218 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1220' height='760' viewBox='0 0 1220 760'>
+<rect width='1220' height='760' fill='#FFFFFF'/>
+<style>
+text { font-family: 'Times New Roman', 'Nimbus Roman', Georgia, serif; fill: #111827; }
+.axis { stroke: #111827; stroke-width: 1.1; }
+.grid { stroke: #E5E7EB; stroke-width: 0.8; }
+.caption { font-size: 15px; font-weight: 700; }
+.label { font-size: 12px; }
+.tick { font-size: 10.5px; fill: #374151; }
+.legend { font-size: 11px; }
+</style>
+<text x='610' y='30' text-anchor='middle' style='font-size:22px;font-weight:700'>TREE speedup under parameter sweeps</text>
+<text x='610' y='52' text-anchor='middle' style='font-size:12px;fill:#4B5563'>Metric: TREE success TPS / baseline success TPS</text>
+<text x='24.0' y='96.0' class='caption'>(a) Branch count</text>
+<line x1='74.0' y1='248.0' x2='392.0' y2='248.0' class='grid'/>
+<text x='66.0' y='251.5' text-anchor='end' class='tick'>0</text>
+<line x1='74.0' y1='213.5' x2='392.0' y2='213.5' class='grid'/>
+<text x='66.0' y='217.0' text-anchor='end' class='tick'>2.5</text>
+<line x1='74.0' y1='179.0' x2='392.0' y2='179.0' class='grid'/>
+<text x='66.0' y='182.5' text-anchor='end' class='tick'>5</text>
+<line x1='74.0' y1='144.5' x2='392.0' y2='144.5' class='grid'/>
+<text x='66.0' y='148.0' text-anchor='end' class='tick'>7.5</text>
+<line x1='74.0' y1='110.0' x2='392.0' y2='110.0' class='grid'/>
+<text x='66.0' y='113.5' text-anchor='end' class='tick'>10</text>
+<line x1='74.0' y1='110.0' x2='74.0' y2='248.0' class='axis'/>
+<line x1='74.0' y1='248.0' x2='392.0' y2='248.0' class='axis'/>
+<line x1='74.0' y1='248.0' x2='74.0' y2='252.0' stroke='#111827'/>
+<text x='74.0' y='266.0' text-anchor='middle' class='tick'>2</text>
+<line x1='153.5' y1='248.0' x2='153.5' y2='252.0' stroke='#111827'/>
+<text x='153.5' y='266.0' text-anchor='middle' class='tick'>4</text>
+<line x1='233.0' y1='248.0' x2='233.0' y2='252.0' stroke='#111827'/>
+<text x='233.0' y='266.0' text-anchor='middle' class='tick'>8</text>
+<line x1='312.5' y1='248.0' x2='312.5' y2='252.0' stroke='#111827'/>
+<text x='312.5' y='266.0' text-anchor='middle' class='tick'>16</text>
+<line x1='392.0' y1='248.0' x2='392.0' y2='252.0' stroke='#111827'/>
+<text x='392.0' y='266.0' text-anchor='middle' class='tick'>32</text>
+<text x='233.0' y='286.0' text-anchor='middle' class='label'>Branch count</text>
+<text x='32.0' y='179.0' transform='rotate(-90 32.0 179.0)' text-anchor='middle' class='label'>Speedup</text>
+<polyline points='74.0,180.7 153.5,177.0 233.0,191.8 312.5,159.7 392.0,142.4' fill='none' stroke='#D55E00' stroke-width='2.8' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='74.0' cy='180.7' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='153.5' cy='177.0' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='233.0' cy='191.8' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='312.5' cy='159.7' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='392.0' cy='142.4' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<text x='74.0' y='172.7' text-anchor='middle' class='tick'>4.87x</text>
+<text x='153.5' y='169.0' text-anchor='middle' class='tick'>5.15x</text>
+<text x='233.0' y='183.8' text-anchor='middle' class='tick'>4.07x</text>
+<text x='312.5' y='151.7' text-anchor='middle' class='tick'>6.40x</text>
+<text x='392.0' y='134.4' text-anchor='middle' class='tick'>7.66x</text>
+<text x='419.0' y='96.0' class='caption'>(b) Client threads</text>
+<line x1='469.0' y1='248.0' x2='787.0' y2='248.0' class='grid'/>
+<text x='461.0' y='251.5' text-anchor='end' class='tick'>0</text>
+<line x1='469.0' y1='213.5' x2='787.0' y2='213.5' class='grid'/>
+<text x='461.0' y='217.0' text-anchor='end' class='tick'>2.5</text>
+<line x1='469.0' y1='179.0' x2='787.0' y2='179.0' class='grid'/>
+<text x='461.0' y='182.5' text-anchor='end' class='tick'>5</text>
+<line x1='469.0' y1='144.5' x2='787.0' y2='144.5' class='grid'/>
+<text x='461.0' y='148.0' text-anchor='end' class='tick'>7.5</text>
+<line x1='469.0' y1='110.0' x2='787.0' y2='110.0' class='grid'/>
+<text x='461.0' y='113.5' text-anchor='end' class='tick'>10</text>
+<line x1='469.0' y1='110.0' x2='469.0' y2='248.0' class='axis'/>
+<line x1='469.0' y1='248.0' x2='787.0' y2='248.0' class='axis'/>
+<line x1='469.0' y1='248.0' x2='469.0' y2='252.0' stroke='#111827'/>
+<text x='469.0' y='266.0' text-anchor='middle' class='tick'>1</text>
+<line x1='548.5' y1='248.0' x2='548.5' y2='252.0' stroke='#111827'/>
+<text x='548.5' y='266.0' text-anchor='middle' class='tick'>4</text>
+<line x1='628.0' y1='248.0' x2='628.0' y2='252.0' stroke='#111827'/>
+<text x='628.0' y='266.0' text-anchor='middle' class='tick'>8</text>
+<line x1='707.5' y1='248.0' x2='707.5' y2='252.0' stroke='#111827'/>
+<text x='707.5' y='266.0' text-anchor='middle' class='tick'>16</text>
+<line x1='787.0' y1='248.0' x2='787.0' y2='252.0' stroke='#111827'/>
+<text x='787.0' y='266.0' text-anchor='middle' class='tick'>32</text>
+<text x='628.0' y='286.0' text-anchor='middle' class='label'>Client threads</text>
+<text x='427.0' y='179.0' transform='rotate(-90 427.0 179.0)' text-anchor='middle' class='label'>Speedup</text>
+<polyline points='469.0,211.3 548.5,182.5 628.0,176.7 707.5,165.9 787.0,153.0' fill='none' stroke='#D55E00' stroke-width='2.8' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='469.0' cy='211.3' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='548.5' cy='182.5' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='628.0' cy='176.7' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='707.5' cy='165.9' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='787.0' cy='153.0' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<text x='469.0' y='203.3' text-anchor='middle' class='tick'>2.66x</text>
+<text x='548.5' y='174.5' text-anchor='middle' class='tick'>4.75x</text>
+<text x='628.0' y='168.7' text-anchor='middle' class='tick'>5.17x</text>
+<text x='707.5' y='157.9' text-anchor='middle' class='tick'>5.95x</text>
+<text x='787.0' y='145.0' text-anchor='middle' class='tick'>6.88x</text>
+<text x='814.0' y='96.0' class='caption'>(c) Hot buckets</text>
+<line x1='864.0' y1='248.0' x2='1182.0' y2='248.0' class='grid'/>
+<text x='856.0' y='251.5' text-anchor='end' class='tick'>0</text>
+<line x1='864.0' y1='213.5' x2='1182.0' y2='213.5' class='grid'/>
+<text x='856.0' y='217.0' text-anchor='end' class='tick'>2.5</text>
+<line x1='864.0' y1='179.0' x2='1182.0' y2='179.0' class='grid'/>
+<text x='856.0' y='182.5' text-anchor='end' class='tick'>5</text>
+<line x1='864.0' y1='144.5' x2='1182.0' y2='144.5' class='grid'/>
+<text x='856.0' y='148.0' text-anchor='end' class='tick'>7.5</text>
+<line x1='864.0' y1='110.0' x2='1182.0' y2='110.0' class='grid'/>
+<text x='856.0' y='113.5' text-anchor='end' class='tick'>10</text>
+<line x1='864.0' y1='110.0' x2='864.0' y2='248.0' class='axis'/>
+<line x1='864.0' y1='248.0' x2='1182.0' y2='248.0' class='axis'/>
+<line x1='864.0' y1='248.0' x2='864.0' y2='252.0' stroke='#111827'/>
+<text x='864.0' y='266.0' text-anchor='middle' class='tick'>1</text>
+<line x1='943.5' y1='248.0' x2='943.5' y2='252.0' stroke='#111827'/>
+<text x='943.5' y='266.0' text-anchor='middle' class='tick'>2</text>
+<line x1='1023.0' y1='248.0' x2='1023.0' y2='252.0' stroke='#111827'/>
+<text x='1023.0' y='266.0' text-anchor='middle' class='tick'>4</text>
+<line x1='1102.5' y1='248.0' x2='1102.5' y2='252.0' stroke='#111827'/>
+<text x='1102.5' y='266.0' text-anchor='middle' class='tick'>8</text>
+<line x1='1182.0' y1='248.0' x2='1182.0' y2='252.0' stroke='#111827'/>
+<text x='1182.0' y='266.0' text-anchor='middle' class='tick'>16</text>
+<text x='1023.0' y='286.0' text-anchor='middle' class='label'>Hot buckets</text>
+<text x='822.0' y='179.0' transform='rotate(-90 822.0 179.0)' text-anchor='middle' class='label'>Speedup</text>
+<polyline points='864.0,122.1 943.5,164.4 1023.0,183.0 1102.5,189.3 1182.0,202.2' fill='none' stroke='#D55E00' stroke-width='2.8' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='864.0' cy='122.1' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='943.5' cy='164.4' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='1023.0' cy='183.0' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='1102.5' cy='189.3' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='1182.0' cy='202.2' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<text x='864.0' y='114.1' text-anchor='middle' class='tick'>9.12x</text>
+<text x='943.5' y='156.4' text-anchor='middle' class='tick'>6.06x</text>
+<text x='1023.0' y='175.0' text-anchor='middle' class='tick'>4.71x</text>
+<text x='1102.5' y='181.3' text-anchor='middle' class='tick'>4.25x</text>
+<text x='1182.0' y='194.2' text-anchor='middle' class='tick'>3.32x</text>
+<text x='24.0' y='416.0' class='caption'>(d) Shared reads</text>
+<line x1='74.0' y1='568.0' x2='392.0' y2='568.0' class='grid'/>
+<text x='66.0' y='571.5' text-anchor='end' class='tick'>0</text>
+<line x1='74.0' y1='533.5' x2='392.0' y2='533.5' class='grid'/>
+<text x='66.0' y='537.0' text-anchor='end' class='tick'>2.5</text>
+<line x1='74.0' y1='499.0' x2='392.0' y2='499.0' class='grid'/>
+<text x='66.0' y='502.5' text-anchor='end' class='tick'>5</text>
+<line x1='74.0' y1='464.5' x2='392.0' y2='464.5' class='grid'/>
+<text x='66.0' y='468.0' text-anchor='end' class='tick'>7.5</text>
+<line x1='74.0' y1='430.0' x2='392.0' y2='430.0' class='grid'/>
+<text x='66.0' y='433.5' text-anchor='end' class='tick'>10</text>
+<line x1='74.0' y1='430.0' x2='74.0' y2='568.0' class='axis'/>
+<line x1='74.0' y1='568.0' x2='392.0' y2='568.0' class='axis'/>
+<line x1='74.0' y1='568.0' x2='74.0' y2='572.0' stroke='#111827'/>
+<text x='74.0' y='586.0' text-anchor='middle' class='tick'>0</text>
+<line x1='180.0' y1='568.0' x2='180.0' y2='572.0' stroke='#111827'/>
+<text x='180.0' y='586.0' text-anchor='middle' class='tick'>4</text>
+<line x1='286.0' y1='568.0' x2='286.0' y2='572.0' stroke='#111827'/>
+<text x='286.0' y='586.0' text-anchor='middle' class='tick'>8</text>
+<line x1='392.0' y1='568.0' x2='392.0' y2='572.0' stroke='#111827'/>
+<text x='392.0' y='586.0' text-anchor='middle' class='tick'>16</text>
+<text x='233.0' y='606.0' text-anchor='middle' class='label'>Shared reads</text>
+<text x='32.0' y='499.0' transform='rotate(-90 32.0 499.0)' text-anchor='middle' class='label'>Speedup</text>
+<polyline points='74.0,538.6 180.0,518.2 286.0,486.6 392.0,442.3' fill='none' stroke='#D55E00' stroke-width='2.8' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='74.0' cy='538.6' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='180.0' cy='518.2' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='286.0' cy='486.6' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='392.0' cy='442.3' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<text x='74.0' y='530.6' text-anchor='middle' class='tick'>2.13x</text>
+<text x='180.0' y='510.2' text-anchor='middle' class='tick'>3.61x</text>
+<text x='286.0' y='478.6' text-anchor='middle' class='tick'>5.90x</text>
+<text x='392.0' y='434.3' text-anchor='middle' class='tick'>9.11x</text>
+<text x='419.0' y='416.0' class='caption'>(e) Aux reads per branch</text>
+<line x1='469.0' y1='568.0' x2='787.0' y2='568.0' class='grid'/>
+<text x='461.0' y='571.5' text-anchor='end' class='tick'>0</text>
+<line x1='469.0' y1='533.5' x2='787.0' y2='533.5' class='grid'/>
+<text x='461.0' y='537.0' text-anchor='end' class='tick'>2.5</text>
+<line x1='469.0' y1='499.0' x2='787.0' y2='499.0' class='grid'/>
+<text x='461.0' y='502.5' text-anchor='end' class='tick'>5</text>
+<line x1='469.0' y1='464.5' x2='787.0' y2='464.5' class='grid'/>
+<text x='461.0' y='468.0' text-anchor='end' class='tick'>7.5</text>
+<line x1='469.0' y1='430.0' x2='787.0' y2='430.0' class='grid'/>
+<text x='461.0' y='433.5' text-anchor='end' class='tick'>10</text>
+<line x1='469.0' y1='430.0' x2='469.0' y2='568.0' class='axis'/>
+<line x1='469.0' y1='568.0' x2='787.0' y2='568.0' class='axis'/>
+<line x1='469.0' y1='568.0' x2='469.0' y2='572.0' stroke='#111827'/>
+<text x='469.0' y='586.0' text-anchor='middle' class='tick'>0</text>
+<line x1='575.0' y1='568.0' x2='575.0' y2='572.0' stroke='#111827'/>
+<text x='575.0' y='586.0' text-anchor='middle' class='tick'>2</text>
+<line x1='681.0' y1='568.0' x2='681.0' y2='572.0' stroke='#111827'/>
+<text x='681.0' y='586.0' text-anchor='middle' class='tick'>4</text>
+<line x1='787.0' y1='568.0' x2='787.0' y2='572.0' stroke='#111827'/>
+<text x='787.0' y='586.0' text-anchor='middle' class='tick'>8</text>
+<text x='628.0' y='606.0' text-anchor='middle' class='label'>Aux reads per branch</text>
+<text x='427.0' y='499.0' transform='rotate(-90 427.0 499.0)' text-anchor='middle' class='label'>Speedup</text>
+<polyline points='469.0,471.7 575.0,489.0 681.0,497.2 787.0,498.9' fill='none' stroke='#D55E00' stroke-width='2.8' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='469.0' cy='471.7' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='575.0' cy='489.0' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='681.0' cy='497.2' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='787.0' cy='498.9' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<text x='469.0' y='463.7' text-anchor='middle' class='tick'>6.98x</text>
+<text x='575.0' y='481.0' text-anchor='middle' class='tick'>5.72x</text>
+<text x='681.0' y='489.2' text-anchor='middle' class='tick'>5.13x</text>
+<text x='787.0' y='490.9' text-anchor='middle' class='tick'>5.00x</text>
+<text x='814.0' y='416.0' class='caption'>(f) Max retries</text>
+<line x1='864.0' y1='568.0' x2='1182.0' y2='568.0' class='grid'/>
+<text x='856.0' y='571.5' text-anchor='end' class='tick'>0</text>
+<line x1='864.0' y1='533.5' x2='1182.0' y2='533.5' class='grid'/>
+<text x='856.0' y='537.0' text-anchor='end' class='tick'>2.5</text>
+<line x1='864.0' y1='499.0' x2='1182.0' y2='499.0' class='grid'/>
+<text x='856.0' y='502.5' text-anchor='end' class='tick'>5</text>
+<line x1='864.0' y1='464.5' x2='1182.0' y2='464.5' class='grid'/>
+<text x='856.0' y='468.0' text-anchor='end' class='tick'>7.5</text>
+<line x1='864.0' y1='430.0' x2='1182.0' y2='430.0' class='grid'/>
+<text x='856.0' y='433.5' text-anchor='end' class='tick'>10</text>
+<line x1='864.0' y1='430.0' x2='864.0' y2='568.0' class='axis'/>
+<line x1='864.0' y1='568.0' x2='1182.0' y2='568.0' class='axis'/>
+<line x1='864.0' y1='568.0' x2='864.0' y2='572.0' stroke='#111827'/>
+<text x='864.0' y='586.0' text-anchor='middle' class='tick'>0</text>
+<line x1='970.0' y1='568.0' x2='970.0' y2='572.0' stroke='#111827'/>
+<text x='970.0' y='586.0' text-anchor='middle' class='tick'>1</text>
+<line x1='1076.0' y1='568.0' x2='1076.0' y2='572.0' stroke='#111827'/>
+<text x='1076.0' y='586.0' text-anchor='middle' class='tick'>2</text>
+<line x1='1182.0' y1='568.0' x2='1182.0' y2='572.0' stroke='#111827'/>
+<text x='1182.0' y='586.0' text-anchor='middle' class='tick'>4</text>
+<text x='1023.0' y='606.0' text-anchor='middle' class='label'>Max retries</text>
+<text x='822.0' y='499.0' transform='rotate(-90 822.0 499.0)' text-anchor='middle' class='label'>Speedup</text>
+<polyline points='864.0,488.6 970.0,492.3 1076.0,491.8 1182.0,486.5' fill='none' stroke='#D55E00' stroke-width='2.8' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='864.0' cy='488.6' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='970.0' cy='492.3' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='1076.0' cy='491.8' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<circle cx='1182.0' cy='486.5' r='3.8' fill='#D55E00' stroke='white' stroke-width='1.1'/>
+<text x='864.0' y='480.6' text-anchor='middle' class='tick'>5.76x</text>
+<text x='970.0' y='484.3' text-anchor='middle' class='tick'>5.49x</text>
+<text x='1076.0' y='483.8' text-anchor='middle' class='tick'>5.52x</text>
+<text x='1182.0' y='478.5' text-anchor='middle' class='tick'>5.91x</text>
+</svg>

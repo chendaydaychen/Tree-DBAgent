@@ -1,0 +1,45 @@
+# Build artifacts
+build/
+cmake-build*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+rundb
+
+# Local dependency bundles and caches
+tools/
+.m2/
+external/YCSB/**/target/
+external/YCSB/.git/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+Agent/.env
+
+# IDE / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated experiment outputs
+results/**
+!results/
+!results/README.md
+!results/all_ycsb_experiments_detailed.csv
+!results/experiment_master_table.csv
+!results/experiment_master_table.md
+!results/paper_figures/
+!results/paper_figures/README.md
+!results/paper_figures/*.svg
+!results/paper_figures/paper_figure_data.csv
+
+# Runtime logs
+*.log
+*.out
+*.err
