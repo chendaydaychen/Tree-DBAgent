@@ -18,6 +18,13 @@ It also now includes a custom agent workload class:
 - `site.ycsb.workloads.TreeAgentWorkload`
 - `site.ycsb.workloads.TxnIncrementWorkload`
 
+The custom workloads model agent-style multi-probe transactions: one logical
+task explores several speculative branches, may expose branch-local tentative
+state in a Saga-like way, and then commits only the selected winner path. The
+experiment is meant to evaluate whether CRDT-inspired speculative state handling
+can preserve high serializable final outcomes while avoiding cascading rollbacks
+from loser branches.
+
 This workload can drive:
 
 - `treeagent.mode=tree`

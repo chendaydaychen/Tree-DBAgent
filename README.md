@@ -1,6 +1,8 @@
 # DB-Agent TREE Transaction Demo
 
-This repository contains a small database demo for evaluating a TREE-style multi-branch transaction model for agent workloads. The main idea is to let an agent explore multiple candidate branches inside one logical transaction tree, then commit only the winner path.
+This repository contains a small database demo for evaluating a TREE-style multi-branch transaction model for agent workloads. The experiments target a new class of agent transactions where one logical task probes many candidate branches before choosing a winner. Under a high serializable isolation target, the goal is to let branch-local intermediate results be observed in a Saga-like way without turning every loser branch into a cascading rollback risk.
+
+The design explores CRDT-inspired semantics for speculative branch state: tentative branch effects can be represented, compared, and discarded or merged deterministically, while the final commit exposes only the selected winner path. This lets the benchmark study whether multi-branch agent exploration can keep serializable final outcomes while reducing aborts and replay work compared with ordinary single-path OCC transactions.
 
 ## What Is Included
 
